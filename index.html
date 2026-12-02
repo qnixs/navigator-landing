@@ -1,170 +1,176 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Навигатор первокурсника ТИУ — Telegram-бот</title>
-    <meta name="description" content="Навигатор первокурсника ТИУ — Telegram-бот, который поможет освоиться в университете." />
-    <meta name="keywords" content="ТИУ, первокурсник, навигатор, телеграм бот" />
-    <meta name="author" content="Команда проекта «Навигатор первокурсника»" />
-    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css"/>
-    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700&amp;subset=cyrillic" rel="stylesheet" />
-    <style>
-      html { scroll-behavior: smooth; }
-      .gradient { background: linear-gradient(90deg, #3357d3 0%, #4238ca 100%); }
-    </style>
-  </head>
-  <body class="leading-normal tracking-normal text-white gradient" style="font-family: 'Source Sans Pro', sans-serif;">
-    <nav id="header" class="fixed w-full z-30 top-0 text-white">
-      <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 py-2">
-        <div class="pl-4 flex items-center">
-          <a class="toggleColour text-white no-underline hover:no-underline font-bold text-xl lg:text-3xl" href="#">🧭 Навигатор ТИУ</a>
-        </div>
-        <div class="block lg:hidden pr-4">
-          <button id="nav-toggle" class="flex items-center p-1 text-blue-800 hover:text-gray-900 focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
-            <svg class="fill-current h-6 w-6" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Меню</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" /></svg>
-          </button>
-        </div>
-        <div class="w-full flex-grow lg:flex lg:items-center lg:w-auto hidden mt-2 lg:mt-0 bg-white lg:bg-transparent text-black p-4 lg:p-0 z-20" id="nav-content">
-          <ul class="list-reset lg:flex justify-end flex-1 items-center">
-            <li class="mr-3"><a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#features">Возможности</a></li>
-            <li class="mr-3"><a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#how">Как начать</a></li>
-            <li class="mr-3"><a class="inline-block text-black no-underline hover:text-gray-800 hover:underline py-2 px-4" href="#connect">QR-код</a></li>
-          </ul>
-          <a id="navAction" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener" class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full mt-4 lg:mt-0 py-4 px-8 shadow opacity-75 focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">Открыть бота</a>
-        </div>
-      </div>
-      <hr class="border-b border-gray-100 opacity-25 my-0 py-0" />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навигатор первокурсника ТИУ</title>
+  <meta name="description" content="Справочник первокурсника Тюменского индустриального университета: контакты, корпуса, общежития, расписание, дедлайны и калькулятор среднего балла. То же самое есть в Telegram-боте.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#" class="brand">Навигатор<span>ТИУ</span></a>
+    <nav class="menu">
+      <a href="#search">Поиск</a>
+      <a href="#institute">Институт</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#map">Карта</a>
+      <a href="#deadlines">Дедлайны</a>
+      <a href="#tools">Инструменты</a>
     </nav>
-    <div class="pt-24">
-      <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
-        <div class="flex flex-col w-full md:w-2/5 justify-center items-start text-center md:text-left">
-          <p class="uppercase tracking-loose w-full">Telegram-бот для студентов ТИУ</p>
-          <h1 class="my-4 text-5xl font-bold leading-tight">Навигатор первокурсника</h1>
-          <p class="leading-normal text-2xl mb-8">Освойся в университете быстрее: всё важное для первого курса — в одном чате.</p>
-          <a href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener" class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out inline-block">Запустить в Telegram</a>
-        </div>
-        <div class="w-full md:w-3/5 py-6 text-center"><img class="w-full md:w-4/5 z-50" src="hero.png" alt="Иллюстрация: учёба" /></div>
+    <a class="btn small" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kicker">Для студентов Тюменского индустриального университета</p>
+      <h1>Навигатор первокурсника</h1>
+      <p class="lead">Контакты институтов, адреса корпусов и общежитий, расписание, дедлайны и калькулятор среднего балла. Всё в одном месте, прямо на этой странице.</p>
+      <div class="row">
+        <a class="btn" href="#search">Найти ответ</a>
+        <a class="btn ghost" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Продолжить в Telegram</a>
       </div>
     </div>
-    <div class="relative -mt-12 lg:-mt-24">
-      <svg viewBox="0 0 1428 174" xmlns="http://www.w3.org/2000/svg"><path fill="#FFFFFF" d="M0,60 C300,160 600,150 900,100 C1150,60 1300,50 1428,80 L1428,174 L0,174 Z" opacity="0.35"/><path fill="#FFFFFF" d="M0,110 C250,170 560,150 860,125 C1130,100 1300,95 1428,120 L1428,174 L0,174 Z"/></svg>
+    <img src="img/welcome.jpg" alt="Карта кампуса, рюкзак и компас" width="1536" height="1024">
+  </div>
+</section>
+
+<section id="search" class="block">
+  <div class="wrap narrow">
+    <h2>Поиск по справочнику</h2>
+    <p class="sub">Напиши, что нужно: «потерял студенческий», «Мельникайте 72», «стипендия».</p>
+    <input id="q" class="field big" type="search" placeholder="Что ищем?" autocomplete="off">
+    <div id="results" class="results"></div>
+  </div>
+</section>
+
+<section id="links" class="block alt">
+  <div class="wrap">
+    <h2>Быстрые ссылки</h2>
+    <div class="grid g4">
+      <a class="tile" href="https://my.tyuiu.ru/schedule" target="_blank" rel="noopener"><b>Моё расписание</b><span>Личный кабинет «Мой ТИУ»</span></a>
+      <a class="tile" href="https://old.tyuiu.ru/shedule_new/bin/preps.py" target="_blank" rel="noopener"><b>Расписание преподавателей</b><span>Найти пару и аудиторию</span></a>
+      <a class="tile" href="https://educon2.tyuiu.ru/" target="_blank" rel="noopener"><b>EDUCON</b><span>Учебные материалы и курсы</span></a>
+      <a class="tile" href="https://sso.tyuiu.ru/forgot-password" target="_blank" rel="noopener"><b>Восстановить пароль</b><span>Доступ к аккаунту ТИУ</span></a>
+      <a class="tile" href="https://www.tyuiu.ru/media/pdf/8ab51a97-688c-4aca-a553-570d8d33c9b3.pdf" target="_blank" rel="noopener"><b>График сессий и каникул</b><span>Технологический институт, 2026–2027</span></a>
+      <a class="tile" href="https://my.tyuiu.ru/" target="_blank" rel="noopener"><b>Мой ТИУ</b><span>Портал студента</span></a>
+      <a class="tile" href="https://www.tyuiu.ru/" target="_blank" rel="noopener"><b>Сайт университета</b><span>tyuiu.ru</span></a>
     </div>
-    <section id="features" class="bg-white border-b py-8">
-      <div class="container max-w-5xl mx-auto m-8">
-        <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">Что умеет бот</h2>
-        <div class="w-full mb-4"><div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div></div>
-        <p class="text-center text-gray-600 text-xl mt-4 mb-6 px-4">Первые недели в вузе — это много нового. Навигатор помогает не растеряться.</p>
-        <div class="flex flex-wrap"><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">🧭</div><h3 class="text-xl font-bold text-gray-800 mb-2">Не потеряешься в вузе</h3><p class="text-gray-600">Подскажет, куда идти и что делать в первые недели: от корпусов и аудиторий до важных мест университета.</p></div></div><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">❓</div><h3 class="text-xl font-bold text-gray-800 mb-2">Ответы на частые вопросы</h3><p class="text-gray-600">Всё, что обычно спрашивают первокурсники, собрано в одном месте — без поиска по чатам и группам.</p></div></div><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">📅</div><h3 class="text-xl font-bold text-gray-800 mb-2">Учёба под рукой</h3><p class="text-gray-600">Полезная информация об учебном процессе, чтобы не пропускать важное и спокойно входить в ритм.</p></div></div><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">📞</div><h3 class="text-xl font-bold text-gray-800 mb-2">Нужные контакты</h3><p class="text-gray-600">Куда обратиться по учебным, бытовым и организационным вопросам — всё в одном диалоге.</p></div></div><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">⚡</div><h3 class="text-xl font-bold text-gray-800 mb-2">Быстро и без регистрации</h3><p class="text-gray-600">Telegram уже у тебя на телефоне: открой бота и сразу пользуйся, ничего не нужно устанавливать.</p></div></div><div class="w-full sm:w-1/2 lg:w-1/3 p-4"><div class="bg-white rounded-lg shadow p-6 h-full"><div class="text-4xl mb-3">🎓</div><h3 class="text-xl font-bold text-gray-800 mb-2">Сделано студентами</h3><p class="text-gray-600">Бот создан командой студентов ТИУ в рамках проектной деятельности — для тех, кто только поступил.</p></div></div></div>
+    <p class="note">Даты сессий зависят от направления и курса и публикуются сканом-таблицей. График других институтов ищи на странице своего института на tyuiu.ru.</p>
+  </div>
+</section>
+
+<section id="institute" class="block">
+  <div class="wrap narrow">
+    <h2>Мой институт</h2>
+    <p class="sub">Выбери институт один раз, браузер запомнит. Дирекция, проектный офис, платные услуги, общежития, учебный отдел.</p>
+    <select id="inst" class="field"></select>
+    <div id="inst-out"></div>
+  </div>
+</section>
+
+<section id="faq" class="block alt">
+  <div class="wrap">
+    <div class="split">
+      <img src="img/faq.jpg" alt="" loading="lazy" width="1536" height="1024">
+      <div>
+        <h2>Частые вопросы</h2>
+        <div id="faq-list" class="acc"></div>
       </div>
-    </section>
-    <section id="how" class="bg-gray-100 border-b py-8">
-      <div class="container max-w-5xl mx-auto m-8">
-        <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">Как начать</h2>
-        <div class="w-full mb-8"><div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div></div>
-        <div class="flex flex-wrap"><div class="w-full sm:w-1/3 p-4 text-center"><div class="gradient text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div><h3 class="text-xl font-bold text-gray-800 mb-2">Открой Telegram</h3><p class="text-gray-600">Перейди по кнопке или отсканируй QR-код с экрана телефона.</p></div><div class="w-full sm:w-1/3 p-4 text-center"><div class="gradient text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div><h3 class="text-xl font-bold text-gray-800 mb-2">Нажми «Запустить»</h3><p class="text-gray-600">Бот сразу поприветствует тебя и покажет, с чего начать.</p></div><div class="w-full sm:w-1/3 p-4 text-center"><div class="gradient text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div><h3 class="text-xl font-bold text-gray-800 mb-2">Задавай вопросы</h3><p class="text-gray-600">Выбирай нужный раздел и получай ответы за пару нажатий.</p></div></div>
+    </div>
+    <h2 class="gap">Памятки</h2>
+    <div id="guides" class="acc"></div>
+  </div>
+</section>
+
+<section id="contacts" class="block">
+  <div class="wrap">
+    <div class="split rev">
+      <div>
+        <h2>Контакты</h2>
+        <p class="sub">Куда звонить и писать по учебным, бытовым и организационным вопросам.</p>
       </div>
-    </section>
-    <section id="connect" class="gradient text-white py-12">
-      <div class="container max-w-4xl mx-auto px-4">
-        <div class="flex flex-wrap items-center justify-center">
-          <div class="w-full md:w-1/2 text-center md:text-left p-4">
-            <h2 class="text-4xl font-bold leading-tight mb-4">Начни прямо сейчас</h2>
-            <p class="text-xl mb-6">Отсканируй QR-код камерой телефона или нажми на кнопку — бот откроется в Telegram.</p>
-            <a href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener" class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out inline-block">@nav_firstgrade_tiu_bot</a>
-          </div>
-          <div class="w-full md:w-1/2 p-4 text-center"><img src="qr.png" alt="QR-код бота @NAV_FIRSTGRADE_TIU_BOT" class="mx-auto rounded-2xl shadow-2xl w-64 sm:w-72" /></div>
+      <img src="img/contacts.jpg" alt="" loading="lazy" width="1536" height="1024">
+    </div>
+    <div id="contact-list" class="grid g3"></div>
+  </div>
+</section>
+
+<section id="map" class="block alt">
+  <div class="wrap">
+    <h2>Корпуса и общежития</h2>
+    <div class="seg"><button class="on" data-t="b">Корпуса</button><button data-t="d">Общежития</button></div>
+    <div id="place-list" class="grid g2"></div>
+  </div>
+</section>
+
+<section id="deadlines" class="block">
+  <div class="wrap narrow">
+    <h2>Дедлайны</h2>
+    <p class="sub">Записывай сроки сдачи работ. Список хранится в твоём браузере. Чтобы бот напоминал в Telegram за 7, 3 и 1 день, добавь дедлайн командой <code>/deadline 25.12 Курсовая</code>.</p>
+    <form id="dl-form" class="inline">
+      <input id="dl-date" class="field" type="date" required>
+      <input id="dl-text" class="field grow" type="text" placeholder="Что сдать" maxlength="120" required>
+      <button class="btn" type="submit">Добавить</button>
+    </form>
+    <ul id="dl-list" class="dl"></ul>
+  </div>
+</section>
+
+<section id="tools" class="block alt">
+  <div class="wrap">
+    <h2>Инструменты</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>Средний балл</h3>
+        <p class="sub">Оценки через пробел или запятую.</p>
+        <input id="gpa-in" class="field" placeholder="5 4 4 5">
+        <p id="gpa-out" class="out"></p>
+      </div>
+      <div class="card">
+        <h3>Выбрать за тебя</h3>
+        <p class="sub">Варианты через запятую.</p>
+        <input id="pick-in" class="field" placeholder="пицца, суши, шаурма">
+        <button id="pick-go" class="btn small">Выбрать</button>
+        <p id="pick-out" class="out"></p>
+      </div>
+      <div class="card">
+        <h3>Монетка и кубик</h3>
+        <div class="row">
+          <button id="coin" class="btn small">Монетка</button>
+          <button id="dice" class="btn small">Кубик</button>
         </div>
+        <p id="toss-out" class="out"></p>
       </div>
-    </section>
-    <footer class="bg-white text-gray-600">
-      <div class="container mx-auto px-4 py-8 text-center">
-        <p class="font-bold text-gray-800">Навигатор первокурсника ТИУ</p>
-        <p class="mt-1">Проект студентов Тюменского индустриального университета</p>
-        <p class="mt-4 text-sm">Шаблон: <a class="text-blue-600 underline" href="https://www.tailwindtoolbox.com/templates/landing-page">Tailwind Toolbox</a> (MIT). Иллюстрация: <a class="text-blue-600 underline" href="https://www.freepik.com/free-vector/isometric-education-illustration_3940819.htm">Freepik</a>.</p>
-      </div>
-    </footer>
-    <script>
-      var scrollpos = window.scrollY;
-      var header = document.getElementById("header");
-      var navcontent = document.getElementById("nav-content");
-      var navaction = document.getElementById("navAction");
-      var brandname = document.getElementById("brandname");
-      var toToggle = document.querySelectorAll(".toggleColour");
+    </div>
+  </div>
+</section>
 
-      document.addEventListener("scroll", function () {
-        /*Apply classes for slide in bar*/
-        scrollpos = window.scrollY;
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2>То же самое в Telegram</h2>
+      <p>Бот напомнит о дедлайнах, запомнит твой институт и ответит на вопрос обычным сообщением. Отсканируй код или нажми кнопку.</p>
+      <a class="btn light" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">@nav_firstgrade_tiu_bot</a>
+    </div>
+    <img src="qr.png" alt="QR-код бота" width="220" height="223">
+  </div>
+</section>
+</main>
 
-        if (scrollpos > 10) {
-          header.classList.add("bg-white");
-          navaction.classList.remove("bg-white");
-          navaction.classList.add("gradient");
-          navaction.classList.remove("text-gray-800");
-          navaction.classList.add("text-white");
-          //Use to switch toggleColour colours
-          for (var i = 0; i < toToggle.length; i++) {
-            toToggle[i].classList.add("text-gray-800");
-            toToggle[i].classList.remove("text-white");
-          }
-          header.classList.add("shadow");
-          navcontent.classList.remove("bg-gray-100");
-          navcontent.classList.add("bg-white");
-        } else {
-          header.classList.remove("bg-white");
-          navaction.classList.remove("gradient");
-          navaction.classList.add("bg-white");
-          navaction.classList.remove("text-white");
-          navaction.classList.add("text-gray-800");
-          //Use to switch toggleColour colours
-          for (var i = 0; i < toToggle.length; i++) {
-            toToggle[i].classList.add("text-white");
-            toToggle[i].classList.remove("text-gray-800");
-          }
-
-          header.classList.remove("shadow");
-          navcontent.classList.remove("bg-white");
-          navcontent.classList.add("bg-gray-100");
-        }
-      });
-    </script>
-    <script>
-      /*Toggle dropdown list*/
-      /*https://gist.github.com/slavapas/593e8e50cf4cc16ac972afcbad4f70c8*/
-
-      var navMenuDiv = document.getElementById("nav-content");
-      var navMenu = document.getElementById("nav-toggle");
-
-      document.onclick = check;
-      function check(e) {
-        var target = (e && e.target) || (event && event.srcElement);
-
-        //Nav Menu
-        if (!checkParent(target, navMenuDiv)) {
-          // click NOT on the menu
-          if (checkParent(target, navMenu)) {
-            // click on the link
-            if (navMenuDiv.classList.contains("hidden")) {
-              navMenuDiv.classList.remove("hidden");
-            } else {
-              navMenuDiv.classList.add("hidden");
-            }
-          } else {
-            // click both outside link and outside menu, hide menu
-            navMenuDiv.classList.add("hidden");
-          }
-        }
-      }
-      function checkParent(t, elm) {
-        while (t.parentNode) {
-          if (t == elm) {
-            return true;
-          }
-          t = t.parentNode;
-        }
-        return false;
-      }
-    </script>
-  </body>
+<footer>
+  <div class="wrap">
+    <b>Навигатор первокурсника ТИУ</b>
+    <span>Студенческий проект, не официальный сервис университета. Данные взяты с tyuiu.ru, у каждой карточки есть источник и дата проверки.</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
 </html>

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "general",
+    "name": "Общие контакты ТИУ",
+    "description": "Общие вопросы и поиск нужного подразделения университета.",
+    "phone": "+7 (3452) 28-36-60",
+    "email": "general@tyuiu.ru",
+    "address": "Тюмень, ул. Володарского, 38",
+    "source_url": "https://www.tyuiu.ru/phones/",
+    "keywords": [
+      "университет",
+      "телефон",
+      "тиу",
+      "адрес"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "educon",
+    "name": "Доступ к EDUCON",
+    "description": "Учебные материалы и курсы. Вход — через корпоративную учётную запись. Если нет доступа, используй восстановление на странице входа; если не видно курса, обратись к преподавателю.",
+    "source_url": "https://educon2.tyuiu.ru/",
+    "keywords": [
+      "educon",
+      "эдукон",
+      "едукон",
+      "логин",
+      "пароль",
+      "поддержка",
+      "личный кабинет",
+      "забыл"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "study-office",
+    "name": "Справки и учебные вопросы · ТИ",
+    "description": "Главный специалист по учебно-методической работе. Справки об обучении и учебные документы.",
+    "phone": "+7 (3452) 28-36-55",
+    "email": "obrubovaip@tyuiu.ru",
+    "address": "Тюмень, ул. Мельникайте, 72, кабинет 312",
+    "scope": "Для студентов Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "справка",
+      "студенческий",
+      "билет",
+      "дубликат",
+      "учебный отдел",
+      "методист",
+      "312"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "social",
+    "name": "Социальная стипендия",
+    "description": "Консультация по оформлению социальной стипендии и необходимым документам.",
+    "phone": "+7 (3452) 68-93-61",
+    "address": "Тюмень, ул. Володарского, 38, кабинет 245",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/stipendiii-i-mery-podderzki/socialnye-stipendii",
+    "keywords": [
+      "стипендия",
+      "социальная",
+      "выплаты"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "military",
+    "name": "Воинский учёт",
+    "description": "Вопросы воинского учёта и справок для военкомата.",
+    "phone": "+7 (3452) 28-34-21",
+    "address": "Тюмень, ул. Володарского, 38, кабинет 110",
+    "source_url": "https://www.tyuiu.ru/university/tiu-segodnia/casto-zadavaemye-voprosy",
+    "keywords": [
+      "военкомат",
+      "приписное",
+      "армия",
+      "воинский учет"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "dormitory",
+    "name": "Общежитие · ТИ",
+    "description": "По вопросам заселения и проживания в общежитии.",
+    "phone": "+7 (3452) 28-35-65",
+    "address": "Тюмень, ул. Мельникайте, 44, кабинет 418",
+    "scope": "Для студентов Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "заселение",
+      "проживание"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "tuition",
+    "name": "Договор и оплата · ТИ",
+    "description": "Отдел платных образовательных услуг: вопросы договора и оплаты обучения.",
+    "phone": "+7 (3452) 68-26-69",
+    "address": "Тюмень, ул. Республики, 70, кабинет 317",
+    "scope": "Для студентов Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "оплата",
+      "договор",
+      "платное",
+      "обучение",
+      "стоимость"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "library",
+    "name": "Библиотека · ТИ",
+    "description": "Помощь с электронными ресурсами, поиском литературы и оформлением списка источников.",
+    "phone": "+7 (3452) 28-30-70",
+    "address": "Тюмень, ул. Мельникайте, 72, кабинет 42",
+    "scope": "Контакт на странице Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "библиотека",
+      "книга",
+      "литература",
+      "источники",
+      "ресурсы"
+    ],
+    "checked_on": "2026-10-31"
+  },
+  {
+    "id": "directorate",
+    "name": "Дирекция института · ТИ",
+    "description": "Вопросы учебного процесса Технологического института.",
+    "phone": "+7 (3452) 28-36-71",
+    "address": "Тюмень, ул. Мельникайте, 72, кабинет 301",
+    "scope": "Для студентов Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "дирекция",
+      "директор",
+      "учебный процесс",
+      "деканат",
+      "301"
+    ],
+    "checked_on": "2026-11-18"
+  },
+  {
+    "id": "psych",
+    "name": "Социально-психологическая служба · ТИ",
+    "description": "Социально-психологическая служба: контакт на странице Технологического института.",
+    "phone": "+7 (3452) 28-36-64",
+    "address": "Тюмень, ул. Володарского, 38, кабинет 324",
+    "scope": "Контакт на странице Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "психолог",
+      "психологическая",
+      "поддержка",
+      "стресс",
+      "324"
+    ],
+    "checked_on": "2026-11-18"
+  },
+  {
+    "id": "union",
+    "name": "Профсоюзная организация",
+    "description": "Профсоюзная организация. На страницах институтов указаны два номера: +7 (3452) 28-36-82 и +7 (3452) 28-36-72; уточни, какой актуален.",
+    "phone": "+7 (3452) 28-36-82",
+    "address": "Тюмень, ул. Володарского, 38, кабинет 154",
+    "scope": "Контакт на странице Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "профсоюз",
+      "профком",
+      "154"
+    ],
+    "checked_on": "2026-11-18"
+  },
+  {
+    "id": "medical",
+    "name": "Здравпункт",
+    "description": "Медицинский пункт университета. Контакт на странице Технологического института.",
+    "phone": "+7 (3452) 68-27-49",
+    "address": "Тюмень, ул. Володарского, 38, здравпункт",
+    "scope": "Контакт на странице Технологического института.",
+    "source_url": "https://www.tyuiu.ru/obrazovanie/instituty/institut-promyslennyx-texnologii-i-inziniringa/kontakty",
+    "keywords": [
+      "медпункт",
+      "врач",
+      "здоровье",
+      "медицинский",
+      "справка",
+      "больница"
+    ],
+    "checked_on": "2026-11-18"
+  },
+  {
+    "id": "admissions",
+    "name": "Приёмная комиссия",
+    "description": "Вопросы поступления и приёма документов.",
+    "phone": "+7 (3452) 28-30-30, +7 (3452) 68-57-66",
+    "email": "priemcom@tyuiu.ru",
+    "address": "Тюмень, ул. Республики, 47",
+    "hours": "Пн–пт, 9:00–17:00",
+    "source_url": "https://www.tyuiu.ru/phones/",
+    "keywords": [
+      "приём",
+      "поступление",
+      "абитуриент",
+      "документы",
+      "комиссия"
+    ],
+    "checked_on": "2026-11-18"
+  }
+]

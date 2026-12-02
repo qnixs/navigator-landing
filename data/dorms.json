@@ -1,0 +1,152 @@
+[
+  {
+    "id": "dorm1",
+    "name": "Общежитие №1",
+    "description": "Студенческий городок «Мельникайте» (офис городка: ул. Мельникайте, 61б).",
+    "address": "Тюмень, ул. Мельникайте, 42",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Мельникайте"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm2",
+    "name": "Общежитие №2",
+    "description": "Студенческий городок «Луначарского» (офис городка: ул. Нагорная, 6, каб. 512).",
+    "address": "Тюмень, ул. Нагорная, 6",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Нагорная"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm2a",
+    "name": "Общежитие №2А",
+    "description": "Студенческий городок «Луначарского» (офис городка: ул. Нагорная, 6, каб. 512).",
+    "address": "Тюмень, ул. Нагорная, 6",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Нагорная"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm3",
+    "name": "Общежитие №3",
+    "description": "Студенческий городок «Луначарского» (офис городка: ул. Нагорная, 6, каб. 512).",
+    "address": "Тюмень, ул. Нагорная, 34",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Нагорная"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm4",
+    "name": "Общежитие №4",
+    "description": "Студенческий городок «Мельникайте» (офис городка: ул. Мельникайте, 61б).",
+    "address": "Тюмень, ул. Мельникайте, 61б",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Мельникайте"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm5",
+    "name": "Общежитие №5",
+    "description": "Студенческий городок «Мельникайте» (офис городка: ул. Мельникайте, 61б).",
+    "address": "Тюмень, ул. Мельникайте, 61б",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Мельникайте"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm6",
+    "name": "Общежитие №6",
+    "description": "Студенческий городок «Мельникайте» (офис городка: ул. Мельникайте, 61б).",
+    "address": "Тюмень, ул. Мельникайте, 44",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Мельникайте"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm9",
+    "name": "Общежитие №9",
+    "description": "Студенческий городок «Луначарского» (офис городка: ул. Нагорная, 6, каб. 512).",
+    "address": "Тюмень, ул. Бабарынка, 20б",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Бабарынка"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm12",
+    "name": "Общежитие №12",
+    "description": "Студенческий городок «Республики» (офис городка: ул. Котовского, 54а).",
+    "address": "Тюмень, ул. Киевская, 80",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Киевская"
+    ],
+    "checked_on": "2026-11-28"
+  },
+  {
+    "id": "dorm15",
+    "name": "Общежитие №15",
+    "description": "Студенческий городок «Республики» (офис городка: ул. Котовского, 54а).",
+    "address": "Тюмень, ул. Котовского, 54а",
+    "source_url": "https://www.tyuiu.ru/infrastruktura/studenceskii-gorodok_/obshhezitiia",
+    "keywords": [
+      "общежитие",
+      "общага",
+      "проживание",
+      "заселение",
+      "Котовского"
+    ],
+    "checked_on": "2026-11-28"
+  }
+]
