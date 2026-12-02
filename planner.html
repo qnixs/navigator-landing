@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Планировщик — Навигатор ТИУ</title>
+  <meta name="description" content="Справочник первокурсника Тюменского индустриального университета: контакты, корпуса, общежития, расписание, дедлайны и калькулятор среднего балла. То же самое есть в Telegram-боте.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="index.html" class="brand">Навигатор<span>ТИУ</span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+    <nav class="menu" id="menu"><a href="index.html">Главная</a><a href="institute.html">Институт</a><a href="faq.html">Вопросы</a><a href="contacts.html">Контакты</a><a href="map.html">Карта</a><a href="planner.html">Планировщик</a></nav>
+    <a class="btn small tg" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+  </div>
+</header>
+<main>
+<section id="deadlines" class="block">
+  <div class="wrap narrow">
+    <h2>Дедлайны</h2>
+    <p class="sub">Записывай сроки сдачи работ. Список хранится в твоём браузере. Чтобы бот напоминал в Telegram за 7, 3 и 1 день, добавь дедлайн командой <code>/deadline 25.12 Курсовая</code>.</p>
+    <form id="dl-form" class="inline">
+      <input id="dl-date" class="field" type="date" required>
+      <input id="dl-text" class="field grow" type="text" placeholder="Что сдать" maxlength="120" required>
+      <button class="btn" type="submit">Добавить</button>
+    </form>
+    <ul id="dl-list" class="dl"></ul>
+  </div>
+</section><section id="tools" class="block alt">
+  <div class="wrap">
+    <h2>Инструменты</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>Средний балл</h3>
+        <p class="sub">Оценки через пробел или запятую.</p>
+        <input id="gpa-in" class="field" placeholder="5 4 4 5">
+        <p id="gpa-out" class="out"></p>
+      </div>
+      <div class="card">
+        <h3>Выбрать за тебя</h3>
+        <p class="sub">Варианты через запятую.</p>
+        <input id="pick-in" class="field" placeholder="пицца, суши, шаурма">
+        <button id="pick-go" class="btn small">Выбрать</button>
+        <p id="pick-out" class="out"></p>
+      </div>
+      <div class="card">
+        <h3>Монетка и кубик</h3>
+        <div class="row">
+          <button id="coin" class="btn small">Монетка</button>
+          <button id="dice" class="btn small">Кубик</button>
+        </div>
+        <p id="toss-out" class="out"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2>То же самое в Telegram</h2>
+      <p>Бот напомнит о дедлайнах, запомнит твой институт и ответит на вопрос обычным сообщением. Отсканируй код или нажми кнопку.</p>
+      <a class="btn light" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">@nav_firstgrade_tiu_bot</a>
+    </div>
+    <img src="qr.png" alt="QR-код бота" width="220" height="223">
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <b>Навигатор первокурсника ТИУ</b>
+    <span>Студенческий проект, не официальный сервис университета. Данные взяты с tyuiu.ru, у каждой карточки есть источник и дата проверки.</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

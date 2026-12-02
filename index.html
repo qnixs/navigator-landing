@@ -11,21 +11,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<body>
 <header class="top">
   <div class="wrap top-in">
-    <a href="#" class="brand">Навигатор<span>ТИУ</span></a>
-    <nav class="menu">
-      <a href="#search">Поиск</a>
-      <a href="#institute">Институт</a>
-      <a href="#faq">Вопросы</a>
-      <a href="#map">Карта</a>
-      <a href="#deadlines">Дедлайны</a>
-      <a href="#tools">Инструменты</a>
-    </nav>
-    <a class="btn small" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+    <a href="index.html" class="brand">Навигатор<span>ТИУ</span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+    <nav class="menu" id="menu"><a href="index.html">Главная</a><a href="institute.html">Институт</a><a href="faq.html">Вопросы</a><a href="contacts.html">Контакты</a><a href="map.html">Карта</a><a href="planner.html">Планировщик</a></nav>
+    <a class="btn small tg" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
   </div>
 </header>
-
 <main>
 <section class="hero">
   <div class="wrap hero-in">
@@ -40,18 +34,14 @@
     </div>
     <img src="img/welcome.jpg" alt="Карта кампуса, рюкзак и компас" width="1536" height="1024">
   </div>
-</section>
-
-<section id="search" class="block">
+</section><section id="search" class="block">
   <div class="wrap narrow">
     <h2>Поиск по справочнику</h2>
     <p class="sub">Напиши, что нужно: «потерял студенческий», «Мельникайте 72», «стипендия».</p>
     <input id="q" class="field big" type="search" placeholder="Что ищем?" autocomplete="off">
     <div id="results" class="results"></div>
   </div>
-</section>
-
-<section id="links" class="block alt">
+</section><section id="links" class="block alt">
   <div class="wrap">
     <h2>Быстрые ссылки</h2>
     <div class="grid g4">
@@ -66,93 +56,6 @@
     <p class="note">Даты сессий зависят от направления и курса и публикуются сканом-таблицей. График других институтов ищи на странице своего института на tyuiu.ru.</p>
   </div>
 </section>
-
-<section id="institute" class="block">
-  <div class="wrap narrow">
-    <h2>Мой институт</h2>
-    <p class="sub">Выбери институт один раз, браузер запомнит. Дирекция, проектный офис, платные услуги, общежития, учебный отдел.</p>
-    <select id="inst" class="field"></select>
-    <div id="inst-out"></div>
-  </div>
-</section>
-
-<section id="faq" class="block alt">
-  <div class="wrap">
-    <div class="split">
-      <img src="img/faq.jpg" alt="" loading="lazy" width="1536" height="1024">
-      <div>
-        <h2>Частые вопросы</h2>
-        <div id="faq-list" class="acc"></div>
-      </div>
-    </div>
-    <h2 class="gap">Памятки</h2>
-    <div id="guides" class="acc"></div>
-  </div>
-</section>
-
-<section id="contacts" class="block">
-  <div class="wrap">
-    <div class="split rev">
-      <div>
-        <h2>Контакты</h2>
-        <p class="sub">Куда звонить и писать по учебным, бытовым и организационным вопросам.</p>
-      </div>
-      <img src="img/contacts.jpg" alt="" loading="lazy" width="1536" height="1024">
-    </div>
-    <div id="contact-list" class="grid g3"></div>
-  </div>
-</section>
-
-<section id="map" class="block alt">
-  <div class="wrap">
-    <h2>Корпуса и общежития</h2>
-    <div class="seg"><button class="on" data-t="b">Корпуса</button><button data-t="d">Общежития</button></div>
-    <div id="place-list" class="grid g2"></div>
-  </div>
-</section>
-
-<section id="deadlines" class="block">
-  <div class="wrap narrow">
-    <h2>Дедлайны</h2>
-    <p class="sub">Записывай сроки сдачи работ. Список хранится в твоём браузере. Чтобы бот напоминал в Telegram за 7, 3 и 1 день, добавь дедлайн командой <code>/deadline 25.12 Курсовая</code>.</p>
-    <form id="dl-form" class="inline">
-      <input id="dl-date" class="field" type="date" required>
-      <input id="dl-text" class="field grow" type="text" placeholder="Что сдать" maxlength="120" required>
-      <button class="btn" type="submit">Добавить</button>
-    </form>
-    <ul id="dl-list" class="dl"></ul>
-  </div>
-</section>
-
-<section id="tools" class="block alt">
-  <div class="wrap">
-    <h2>Инструменты</h2>
-    <div class="grid g3">
-      <div class="card">
-        <h3>Средний балл</h3>
-        <p class="sub">Оценки через пробел или запятую.</p>
-        <input id="gpa-in" class="field" placeholder="5 4 4 5">
-        <p id="gpa-out" class="out"></p>
-      </div>
-      <div class="card">
-        <h3>Выбрать за тебя</h3>
-        <p class="sub">Варианты через запятую.</p>
-        <input id="pick-in" class="field" placeholder="пицца, суши, шаурма">
-        <button id="pick-go" class="btn small">Выбрать</button>
-        <p id="pick-out" class="out"></p>
-      </div>
-      <div class="card">
-        <h3>Монетка и кубик</h3>
-        <div class="row">
-          <button id="coin" class="btn small">Монетка</button>
-          <button id="dice" class="btn small">Кубик</button>
-        </div>
-        <p id="toss-out" class="out"></p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="cta">
   <div class="wrap cta-in">
     <div>
@@ -164,7 +67,6 @@
   </div>
 </section>
 </main>
-
 <footer>
   <div class="wrap">
     <b>Навигатор первокурсника ТИУ</b>

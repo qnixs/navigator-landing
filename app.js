@@ -1,6 +1,17 @@
 (function () {
   'use strict';
-  var $ = function (s) { return document.querySelector(s); };
+  // pages contain only some sections: a missing element gets a detached stub
+  var $ = function (s) { return document.querySelector(s) || document.createElement('div'); };
+  (function nav() {
+    var page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.menu a').forEach(function (a) {
+      if (a.getAttribute('href') === page) a.classList.add('on');
+    });
+    var b = document.querySelector('.burger'), m = document.getElementById('menu');
+    if (b) b.addEventListener('click', function () {
+      var o = m.classList.toggle('open'); b.setAttribute('aria-expanded', o);
+    });
+  })();
   var esc = function (s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];

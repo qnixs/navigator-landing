@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Навигатор ТИУ</title>
+  <meta name="description" content="Справочник первокурсника Тюменского индустриального университета: контакты, корпуса, общежития, расписание, дедлайны и калькулятор среднего балла. То же самое есть в Telegram-боте.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="index.html" class="brand">Навигатор<span>ТИУ</span></a>
+    <button class="burger" aria-label="Меню" aria-expanded="false">Меню</button>
+    <nav class="menu" id="menu"><a href="index.html">Главная</a><a href="institute.html">Институт</a><a href="faq.html">Вопросы</a><a href="contacts.html">Контакты</a><a href="map.html">Карта</a><a href="planner.html">Планировщик</a></nav>
+    <a class="btn small tg" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+  </div>
+</header>
+<main>
+<section id="contacts" class="block">
+  <div class="wrap">
+    <div class="split rev">
+      <div>
+        <h2>Контакты</h2>
+        <p class="sub">Куда звонить и писать по учебным, бытовым и организационным вопросам.</p>
+      </div>
+      <img src="img/contacts.jpg" alt="" loading="lazy" width="1536" height="1024">
+    </div>
+    <div id="contact-list" class="grid g3"></div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap cta-in">
+    <div>
+      <h2>То же самое в Telegram</h2>
+      <p>Бот напомнит о дедлайнах, запомнит твой институт и ответит на вопрос обычным сообщением. Отсканируй код или нажми кнопку.</p>
+      <a class="btn light" href="https://t.me/nav_firstgrade_tiu_bot" target="_blank" rel="noopener">@nav_firstgrade_tiu_bot</a>
+    </div>
+    <img src="qr.png" alt="QR-код бота" width="220" height="223">
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <b>Навигатор первокурсника ТИУ</b>
+    <span>Студенческий проект, не официальный сервис университета. Данные взяты с tyuiu.ru, у каждой карточки есть источник и дата проверки.</span>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
